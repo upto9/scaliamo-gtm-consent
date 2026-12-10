@@ -1,0 +1,6 @@
+homepage: "https://scaliamo.com"
+documentation: "https://github.com/upto9/scaliamo-gtm-consent#readme"
+versions:
+  # Newest first. Each sha is a commit of this repository that holds the template.tpl of that version.
+  - sha: ee697db1f821d907d5b6115b5d4f7934fc384101
+    changeNotes: First version. Works with the Scaliamo Cookie Consent script 1.9.0 or later.
